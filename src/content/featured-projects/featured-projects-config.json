@@ -1,0 +1,81 @@
+[
+    {
+        "id": "featured-project-medicascade",
+        "title": "MediCascade – AI Clinical Document Analysis",
+        "year": "AI & Full Stack",
+        "location": "Python + FastAPI + React",
+        "demo": "https://github.com/ashid-n/medicascade--ai",
+        "github": "https://github.com/ashid-n/medicascade--ai.git",
+        "tags": [
+            "Python",
+            "FastAPI",
+            "React",
+            "Vite",
+            "Tailwind CSS",
+            "SQLite",
+            "Groq",
+            "NLP",
+            "PubMed",
+            "OpenFDA"
+        ],
+        "description": "An AI-powered clinical document analysis platform that transforms patient PDFs into explainable, evidence-backed clinical summaries. Features a multi-agent AI pipeline, medical evidence validation, and source-page traceability for transparent reporting.",
+        "image": "/assets/featured-projects/medicascade.png",
+        "jpg": "/assets/featured-projects/medicascade.png"
+    },
+    {
+        "id": "featured-project-doctor-booking",
+        "title": "Doctor Appointment Booking",
+        "year": "Full Stack",
+        "location": "MERN Stack",
+        "demo": "https://github.com/ashid-n/Doctor-Appointment-Booking",
+        "github": "https://github.com/ashid-n/Doctor-Appointment-Booking.git",
+        "tags": [
+            "MongoDB",
+            "Express.js",
+            "React.js",
+            "Node.js",
+            "JWT",
+            "Stripe",
+            "Mongoose",
+            "React Router",
+            "Material-UI",
+            "Bootstrap"
+        ],
+        "description": "Full-stack MERN platform featuring user authentication, appointment booking with form validation, database management, and Stripe payment gateway integration.",
+        "image": "/assets/featured-projects/doctor-booking.jpg",
+        "jpg": "/assets/featured-projects/doctor-booking.jpg"
+    },
+    {
+        "id": "featured-project-travel-website",
+        "title": "Travel Website",
+        "year": "Frontend",
+        "location": "React.js",
+        "demo": "https://travel-n.netlify.app/",
+        "github": "https://github.com/ashid-n/travel-website.git",
+        "tags": [
+            "React.js",
+            "CSS",
+            "Responsive Design"
+        ],
+        "description": "Dynamic, responsive travel website built from scratch using React's component-based architecture and interactive user interface.",
+        "image": "/assets/featured-projects/travel-website.jpg",
+        "jpg": "/assets/featured-projects/travel-website.jpg"
+    },
+    {
+        "id": "featured-project-travel-management",
+        "title": "Travel Management System",
+        "year": "Full Stack",
+        "location": "Web App",
+        "demo": "https://github.com/ashid-n/Tour-Management",
+        "github": "https://github.com/ashid-n/Tour-Management",
+        "tags": [
+            "React.js",
+            "Node.js",
+            "Express.js",
+            "MongoDB"
+        ],
+        "description": "A travel management system that allows users to book travel packages and manage reservations.",
+        "image": "/assets/featured-projects/travel-management.jpg",
+        "jpg": "/assets/featured-projects/travel-management.jpg"
+    }
+]

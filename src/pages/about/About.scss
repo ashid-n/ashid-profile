@@ -1,0 +1,94 @@
+.about-hero {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    padding-top: 2rem;
+
+    @media (min-width: 48em) {
+        flex-direction: row;
+    }
+
+    @media (min-width: 62em) {
+        gap: 3rem;
+    }
+}
+
+.about-photo-col {
+    flex: 0.35;
+}
+
+.about-photo {
+    width: 100%;
+    border-radius: 0.75rem;
+    display: block;
+}
+
+.about-bio-col {
+    flex: 0.85;
+}
+
+.about-name {
+    font-size: 2.25rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 0;
+}
+
+.about-pronunciation {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+.about-pronunciation-text {
+    font-weight: 700;
+    opacity: 0.5;
+    margin: 0;
+}
+
+.about-pronunciation-btn {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0.25rem;
+    display: inline-flex;
+    align-items: center;
+    font-size: 1rem;
+    color: inherit;
+}
+
+.about-bio {
+    padding-top: 1rem;
+}
+
+.about-timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+    margin-top: 4rem;
+    justify-content: space-between;
+
+    @media (min-width: 48em) {
+        flex-direction: row;
+        gap: 1.5rem;
+    }
+
+    @media (min-width: 62em) {
+        gap: 3rem;
+    }
+}
+
+.about-edu-col {
+    flex: 0.6;
+    flex-shrink: 0;
+    overflow: hidden;
+}
+
+.about-exp-col {
+    flex: 0.6;
+    overflow: hidden;
+}
+
+.about-skills {
+    padding-top: 4rem;
+}

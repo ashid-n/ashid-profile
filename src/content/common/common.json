@@ -1,0 +1,30 @@
+{
+    "name": "Ashid N",
+    "logoType": {
+        "mobile": "AN",
+        "desktop": "Ashid N"
+    },
+    "mainPicture": "/assets/ashid.jpg",
+    "mainPictureJPG": "/assets/ashid.jpg",
+    "pronunciation": "",
+    "audioFile": "",
+    "cssVarPrefix": "an",
+    "email": "ashid6266@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/ashid-n-ashid/",
+    "github": "https://github.com/ashid-n",
+    "resume": "/Ashid_N_Resume.pdf",
+    "socials": [
+        {
+            "type": "linkedin",
+            "link": "https://www.linkedin.com/in/ashid-n-ashid/"
+        },
+        {
+            "type": "github",
+            "link": "https://github.com/ashid-n"
+        },
+        {
+            "type": "mail",
+            "link": "mailto:ashid6266@gmail.com"
+        }
+    ]
+}

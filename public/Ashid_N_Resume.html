@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ashid N - Resume</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 0.42in 0.48in;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 9.5pt;
+      line-height: 1.35;
+      color: #111111;
+      background: #f3f4f6;
+    }
+
+    .toolbar {
+      max-width: 820px;
+      margin: 14px auto 0;
+      padding: 0 12px;
+      display: flex;
+      justify-content: flex-end;
+      gap: 8px;
+    }
+
+    .print-btn {
+      background: #111827;
+      color: #ffffff;
+      border: none;
+      border-radius: 6px;
+      padding: 8px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .print-btn:hover {
+      background: #1f2937;
+    }
+
+    .page {
+      max-width: 820px;
+      margin: 12px auto 24px;
+      background: #ffffff;
+      padding: 0.42in 0.48in;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    }
+
+    header {
+      text-align: center;
+      border-bottom: 1.5px solid #111111;
+      padding-bottom: 7px;
+      margin-bottom: 8px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 18pt;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+
+    .headline {
+      margin: 2px 0 4px;
+      font-size: 10pt;
+      font-weight: 600;
+      color: #222222;
+    }
+
+    .contact {
+      margin: 0;
+      font-size: 8.8pt;
+      color: #222222;
+    }
+
+    .contact a {
+      color: #111111;
+      text-decoration: none;
+    }
+
+    section {
+      margin-bottom: 8px;
+    }
+
+    section:last-child {
+      margin-bottom: 0;
+    }
+
+    h2 {
+      margin: 0 0 4px;
+      font-size: 10pt;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      border-bottom: 1px solid #888888;
+      padding-bottom: 2px;
+    }
+
+    p {
+      margin: 0;
+    }
+
+    .item {
+      margin-bottom: 6px;
+    }
+
+    .item:last-child {
+      margin-bottom: 0;
+    }
+
+    .item-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 9.5pt;
+    }
+
+    .item-sub {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-style: italic;
+      font-size: 9pt;
+      color: #333333;
+      margin-bottom: 2px;
+    }
+
+    ul {
+      margin: 2px 0 0 16px;
+      padding: 0;
+    }
+
+    li {
+      margin-bottom: 1.5px;
+    }
+
+    .skills-grid p {
+      margin-bottom: 2px;
+    }
+
+    .skills-grid p:last-child {
+      margin-bottom: 0;
+    }
+
+    .proj-title {
+      font-weight: 700;
+    }
+
+    .proj-meta {
+      font-weight: 400;
+      font-size: 8.8pt;
+      color: #333333;
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+      }
+
+      .toolbar {
+        display: none;
+      }
+
+      .page {
+        margin: 0;
+        padding: 0;
+        max-width: none;
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <button class="print-btn" type="button" onclick="window.print()">Save as PDF / Print</button>
+  </div>
+
+  <main class="page">
+    <header>
+      <h1>Ashid N</h1>
+      <p class="headline">Full Stack &amp; AI Developer (MERN Stack | Python &amp; FastAPI)</p>
+      <p class="contact">
+        Kollam, Kerala &nbsp;|&nbsp;
+        <a href="mailto:ashid6266@gmail.com">ashid6266@gmail.com</a> &nbsp;|&nbsp;
+        <a href="https://github.com/ashid-n">github.com/ashid-n</a> &nbsp;|&nbsp;
+        <a href="https://www.linkedin.com/in/ashid-n-ashid/">linkedin.com/in/ashid-n-ashid</a>
+      </p>
+    </header>
+
+    <section>
+      <h2>Summary</h2>
+      <p>
+        Full Stack and AI Developer and final-year B.Tech Artificial Intelligence &amp; Data Science student with hands-on experience building scalable MERN stack applications, Python/FastAPI backends, and multi-agent AI pipelines. Focused on problem solving, clean architecture, and writing readable, maintainable code.
+      </p>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+      <div class="item">
+        <div class="item-header">
+          <span>K-DISC (Kerala Development and Innovation Strategic Council)</span>
+          <span>Present</span>
+        </div>
+        <div class="item-sub">
+          <span>Full Stack Developer</span>
+          <span>Thiruvananthapuram, Kerala</span>
+        </div>
+        <ul>
+          <li>Developing and maintaining full-stack web applications using modern frontend and backend technologies.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span>Techmindz</span>
+          <span>2023 – 2024</span>
+        </div>
+        <div class="item-sub">
+          <span>MERN Stack Developer Intern</span>
+          <span>Carnival Infopark Phase 4, Kochi</span>
+        </div>
+        <ul>
+          <li>Built responsive React.js user interfaces and RESTful backend services using Node.js, Express.js, and MongoDB.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <div class="item">
+        <div class="item-header">
+          <span class="proj-title">MediCascade – AI Clinical Document Analysis <span class="proj-meta">| Python, FastAPI, React, Vite, Tailwind CSS, SQLite, Groq, NLP, PubMed, OpenFDA</span></span>
+          <span class="proj-meta"><a href="https://github.com/ashid-n/medicascade--ai">GitHub</a></span>
+        </div>
+        <ul>
+          <li>Built an AI-powered clinical document analysis platform transforming patient PDFs into explainable, evidence-backed clinical summaries with a multi-agent AI pipeline, medical evidence validation, and source-page traceability.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span class="proj-title">Doctor Appointment Booking <span class="proj-meta">| MongoDB, Express.js, React.js, Node.js, JWT, Stripe, Material-UI, Bootstrap</span></span>
+          <span class="proj-meta"><a href="https://github.com/ashid-n/Doctor-Appointment-Booking">GitHub</a></span>
+        </div>
+        <ul>
+          <li>Designed and implemented a full-stack MERN platform with JWT authentication, appointment scheduling, form validation, and Stripe payment gateway integration.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span class="proj-title">Travel Management System <span class="proj-meta">| React.js, Node.js, Express.js, MongoDB</span></span>
+          <span class="proj-meta"><a href="https://github.com/ashid-n/Tour-Management">GitHub</a></span>
+        </div>
+        <ul>
+          <li>Developed a full-stack travel management system enabling users to browse travel packages, book trips, and manage reservations.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span class="proj-title">Travel Website <span class="proj-meta">| React.js, CSS, Responsive Design</span></span>
+          <span class="proj-meta"><a href="https://travel-n.netlify.app/">Live</a> | <a href="https://github.com/ashid-n/travel-website">GitHub</a></span>
+        </div>
+        <ul>
+          <li>Built a responsive travel website from scratch using React's component-based architecture and interactive UI.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span class="proj-title">Article Website Portal <span class="proj-meta">| EJS, Node.js, Express.js, Nodemailer</span></span>
+          <span class="proj-meta"><a href="https://github.com/ashid-n/Article-website-portal">GitHub</a></span>
+        </div>
+        <ul>
+          <li>Implemented blog CRUD, premium commenting/liking, admin user management, and topic manager moderation workflows.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <div class="skills-grid">
+        <p><strong>Languages:</strong> JavaScript, Python, R, C++, C#, HTML, CSS, SCSS</p>
+        <p><strong>Frontend:</strong> React.js, Vite, Material-UI (React MUI), Tailwind CSS, Bootstrap</p>
+        <p><strong>Backend &amp; AI:</strong> Node.js, Express.js, FastAPI, JWT, Groq, NLP, PubMed, OpenFDA</p>
+        <p><strong>Databases &amp; BaaS:</strong> MongoDB, MongoDB Atlas, MySQL, PostgreSQL, SQLite, Firebase, Supabase</p>
+        <p><strong>Tools &amp; Platforms:</strong> Git, GitHub, Postman, Hoppscotch, Figma, Ghosts</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="item">
+        <div class="item-header">
+          <span>College of Engineering Karunagappally — B.Tech in Artificial Intelligence and Data Science</span>
+          <span>2023 – Present (4th Year)</span>
+        </div>
+      </div>
+      <div class="item">
+        <div class="item-header">
+          <span>Younus College of Polytechnic — Diploma in Computer Science (CGPA: 7.77)</span>
+          <span>2020 – 2023</span>
+        </div>
+      </div>
+      <div class="item">
+        <div class="item-header">
+          <span>J.F.K.M.VHSS — Higher Secondary (79%)</span>
+          <span>2018 – 2020</span>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

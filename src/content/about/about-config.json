@@ -1,0 +1,103 @@
+{
+    "educations": [
+        {
+            "id": "edu-0",
+            "school": "College of Engineering Karunagappally",
+            "degree": "B.Tech in Artificial Intelligence and Data Science",
+            "duration": "2023 - Present",
+            "content": [
+                "Currently studying in 4th Year"
+            ]
+        },
+        {
+            "id": "edu-1",
+            "school": "Younus College of Polytechnic",
+            "degree": "Diploma in Computer Science",
+            "duration": "2020 - 2023",
+            "content": [
+                "CGPA: 7.77"
+            ]
+        },
+        {
+            "id": "edu-2",
+            "school": "J.F.K.M.VHSS",
+            "degree": "Higher Secondary",
+            "duration": "2018 - 2020",
+            "content": [
+                "Mark: 79%"
+            ]
+        }
+    ],
+    "experiences": [
+        {
+            "id": "exp-0",
+            "company": "K-DISC – Kerala Development and Innovation Strategic Council",
+            "position": "Full Stack Developer",
+            "duration": "Present",
+            "description": [
+                "Thiruvananthapuram"
+            ]
+        },
+        {
+            "id": "exp-1",
+            "company": "Techmindz",
+            "position": "MERN Stack Developer Intern",
+            "duration": "2023 - Present",
+            "description": [
+                "Working at Carnival Infopark Phase 4, Kochi, Kakkanad.",
+                "Building responsive frontend interfaces and full-stack web applications using React.js, Node.js, Express.js, and MongoDB."
+            ]
+        }
+    ],
+    "skills": [
+        {
+            "title": "Programming",
+            "tools": [
+                "JavaScript",
+                "Python",
+                "R",
+                "C++",
+                "C#"
+            ]
+        },
+        {
+            "title": "Frontend",
+            "tools": [
+                "React.js",
+                "HTML",
+                "CSS",
+                "SCSS",
+                "Material-UI",
+                "React MUI",
+                "Bootstrap",
+                "Tailwind CSS"
+            ]
+        },
+        {
+            "title": "Backend & Database",
+            "tools": [
+                "Node.js",
+                "Express.js",
+                "MongoDB",
+                "MongoDB Atlas",
+                "MySQL",
+                "PostgreSQL",
+                "Firebase",
+                "Supabase",
+                "JWT"
+            ]
+        },
+        {
+            "title": "Tools & Design",
+            "tools": [
+                "Git",
+                "GitHub",
+                "Postman",
+                "Hoppscotch",
+                "Figma",
+                "Ghosts"
+            ]
+        }
+    ],
+    "blog": []
+}

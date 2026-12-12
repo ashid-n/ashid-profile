@@ -1,0 +1,47 @@
+[
+    {
+        "id": "other-project-spotify-clone",
+        "title": "Spotify Clone",
+        "year": "Mini Project",
+        "github": "https://github.com/ashid-n/spotify-clone.git",
+        "demo": "https://main--resonant-fox-7a82ce.netlify.app/",
+        "tags": [
+            "React.js",
+            "Frontend",
+            "UI/UX"
+        ],
+        "description": "Frontend music streaming interface built to showcase clean layout and an interactive, user-friendly experience.",
+        "image": "/assets/other-projects/spotify-clone.jpg",
+        "jpg": "/assets/other-projects/spotify-clone.jpg"
+    },
+    {
+        "id": "other-project-omnifood",
+        "title": "Omnifood",
+        "year": "Mini Project",
+        "github": "https://github.com/ashid-n/omnifood.git",
+        "demo": "https://omnifood.dev/",
+        "tags": [
+            "HTML",
+            "CSS",
+            "Responsive Design"
+        ],
+        "description": "Single-page responsive website built as a final HTML/CSS project for a fictional company providing AI-based meals through a subscription service.",
+        "image": "/assets/other-projects/omnifood.jpg",
+        "jpg": "/assets/other-projects/omnifood.jpg"
+    },
+    {
+        "id": "other-project-article-portal",
+        "title": "Article Website Portal",
+        "year": "Backend / SSR",
+        "github": "https://github.com/ashid-n/Article-website-portal.git",
+        "tags": [
+            "EJS",
+            "Node.js",
+            "Express.js",
+            "Nodemailer"
+        ],
+        "description": "Web application where users can post, edit, and delete blogs, with premium commenting and liking features, admin user management, and topic manager moderation.",
+        "image": "/assets/other-projects/noq.webp",
+        "jpg": "/assets/other-projects/noq.jpeg"
+    }
+]
